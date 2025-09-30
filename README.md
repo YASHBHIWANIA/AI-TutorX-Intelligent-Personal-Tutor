@@ -1,8 +1,37 @@
-# CollabBoard
-Draw anything. Collaborate on ideas. But, together. This application is built using the MERN stack, with MongoDB, Express, React and Node.js. This instance is a project demonstration only and not meant for production.
-It utilises socket.io for real-time drawing and chat messages, and needlessjs for working with HTML canvases.
+<a href="https://www.llamatutor.com">
+  <img alt="Llama Tutor" src="./public/og-image.png">
+  <h1 align="center">Llama Tutor</h1>
+</a>
 
-# Why tho?
-CollabBoard is here to help you collaborate with your friends, colleagues, classmates and just about anyone on just about anything from project ideas to organic chemistry to your next business plan. Anyone can create a drawing boardsl Registered users can also manage their drawboards. They can then share the link to the drawing board with other people, who can join and draw together. Chat functionality has been added to make this process easier.
+<p align="center">
+  An open source AI personal tutor. Powered by Llama 3 70B & Together.ai
+</p>
 
-The application is live [here](https://cryptic-oasis-85688.herokuapp.com)
+## Tech stack
+
+- Llama 3.1 70B from Meta for the LLM
+- Together AI for LLM inference
+- Next.js app router with Tailwind
+- Serper for the search API
+- Helicone for observability
+- Plausible for website analytics
+
+## Cloning & running
+
+1. Fork or clone the repo
+2. Create an account at [Together AI](https://togetherai.link) for the LLM
+3. Create an account at [SERP API](https://serper.dev/) or with Azure ([Bing Search API](https://www.microsoft.com/en-us/bing/apis/bing-web-search-api))
+4. Create an account at [Helicone](https://www.helicone.ai/) for observability
+5. Create a `.env` (use the `.example.env` for reference) and replace the API keys
+6. Run `npm install` and `npm run dev` to install dependencies and run locally
+
+## Future Tasks
+
+- [ ] Add a share & copy buttons that folks can click on after convos are generated
+- [ ] Add potential follow up questions + new chat at the end of chat page
+- [ ] Split the page into two pages and add back the footer
+- [ ] Move all my icons into their own typescript file (transform.tools)
+- [ ] Add a more detailed landing page with a nice section with the GitHub link
+- [ ] Add nice hamburger menu on mobile
+- [ ] Try out the generative UI stuff from Vercel
+- [ ] Add a nicer dropdown overall
